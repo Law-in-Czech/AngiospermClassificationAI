@@ -20,3 +20,10 @@ training_history.csv: this was a history of the models and how they were trained
 yolo26n-cls.py: yolos model the data is trained on
 
 models: directory of all of the models that were made, the best model is classy_angiosperms
+
+
+LINKS TO SOURCES:
+
+inaturalist's python API, source of the dataset: https://pyinaturalist.readthedocs.io/en/stable/
+
+Ultralytic's YOLO API, source of the model: 
