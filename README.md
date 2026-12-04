@@ -26,4 +26,4 @@ LINKS TO SOURCES:
 
 inaturalist's python API, source of the dataset: https://pyinaturalist.readthedocs.io/en/stable/
 
-Ultralytic's YOLO API, source of the model: 
+Ultralytic's YOLO API, source of the model: https://docs.ultralytics.com/reference
